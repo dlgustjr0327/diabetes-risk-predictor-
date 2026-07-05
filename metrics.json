@@ -1,0 +1,10 @@
+{
+  "auc": 0.909,
+  "accuracy": 0.852,
+  "precision": 0.468,
+  "recall": 0.838,
+  "f1": 0.6,
+  "n_train": 4470,
+  "n_test": 1118,
+  "data_source": "REAL_KNHANES"
+}
